@@ -1,0 +1,20 @@
+# tahmin.betik — 1 ile 100 arasında bir sayı tut, ClaudeOS sorsun
+yaz "Sayı tahmin oyunu!"
+ad = girdi("Adın ne?")
+gizli = rastgele(1, 100)
+hak = 0
+yaz "Merhaba " + ad + ". 1 ile 100 arasında bir sayı tuttum."
+iken dogru {
+  t = sayi(girdi("Tahminin:"))
+  eger t == yok {
+    yaz "  Bir sayı yaz."
+    devam
+  }
+  hak = hak + 1
+  eger t < gizli { yaz "  Daha büyük." }
+  degilse eger t > gizli { yaz "  Daha küçük." }
+  degilse {
+    yaz "  Bildin! " + hak + " tahminde."
+    kir
+  }
+}

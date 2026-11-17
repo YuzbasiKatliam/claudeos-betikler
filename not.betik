@@ -1,0 +1,13 @@
+# not.betik — notlar dosyasına tarihli not ekler ya da notları gösterir
+# Kullanım: not                 notları göster
+#           not ekmek al        not ekle
+eski = ""
+eger dosya_var("notlar") { eski = oku_dosya("notlar") }
+eger uzunluk(argumanlar) == 0 {
+  eger eski == "" { yaz "Henüz not yok. Eklemek için: not ekmek al" } degilse { yaz eski }
+} degilse {
+  yeni = tarih() + " " + saat() + "  " + birlestir(argumanlar, " ")
+  eger eski != "" { yeni = eski + "\n" + yeni }
+  yaz_dosya("notlar", yeni)
+  yaz "Not eklendi. Hepsi için: not"
+}

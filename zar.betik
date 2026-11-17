@@ -1,0 +1,15 @@
+# zar.betik — zar atar ve her yüzün kaç kez geldiğini sayar
+# Kullanım: zar          (600 atış)
+#           zar 6000     (6000 atış)
+kac = 600
+eger uzunluk(argumanlar) > 0 { kac = argumanlar[0] }
+sayilar = [0, 0, 0, 0, 0, 0]
+her i 1..kac {
+  z = rastgele(1, 6)
+  sayilar[z - 1] = sayilar[z - 1] + 1
+}
+yaz kac + " atışta her yüz:"
+her y 1..6 {
+  adet = sayilar[y - 1]
+  yaz "  " + y + ": " + "#" * (adet * 40 / kac) + " " + adet
+}

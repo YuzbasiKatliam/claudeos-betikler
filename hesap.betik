@@ -1,0 +1,27 @@
+# hesap.betik — basit hesap makinesi (tam sayılarla)
+# Kullanım: hesap      sonra "12 * 7" gibi yaz; çıkmak için boş bırakıp Enter
+yaz "Hesap makinesi: sayı işlem sayı (+ - * / %). Çıkmak için boş Enter."
+iken dogru {
+  satir = girdi("hesap>")
+  eger satir == "" { kir }
+  p = bol(satir, "")
+  eger uzunluk(p) != 3 {
+    yaz "  Böyle yaz: 12 * 7"
+    devam
+  }
+  a = sayi(p[0])
+  b = sayi(p[2])
+  op = p[1]
+  eger a == yok veya b == yok {
+    yaz "  Sayılar tam sayı olmalı"
+    devam
+  }
+  eger op == "+" { yaz "  = " + (a + b) }
+  degilse eger op == "-" { yaz "  = " + (a - b) }
+  degilse eger op == "*" { yaz "  = " + (a * b) }
+  degilse eger (op == "/" veya op == "%") ve b == 0 { yaz "  Sıfıra bölünmez" }
+  degilse eger op == "/" { yaz "  = " + (a / b) + "  (kalan " + (a % b) + ")" }
+  degilse eger op == "%" { yaz "  = " + (a % b) }
+  degilse { yaz "  Bilinmeyen işlem: " + op }
+}
+yaz "Görüşürüz."

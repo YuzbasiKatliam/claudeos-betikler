@@ -1,0 +1,5 @@
+# saat.betik — 10 saniye boyunca her saniye saati yazar (Esc ile durur)
+her i 1..10 {
+  yaz saat()
+  bekle(1000)
+}

@@ -1,0 +1,8 @@
+# kontrol.betik — bir sitenin ayakta olup olmadığına bakar
+# Kullanım: kontrol                          (example.com)
+#           kontrol https://www.google.com
+# Düzenli denetim için: zamanla 30 kontrol
+adres = "https://example.com"
+eger uzunluk(argumanlar) > 0 { adres = argumanlar[0] }
+sayfa = web(adres)
+yaz tarih() + " " + saat() + "  " + adres + ": ayakta, " + uzunluk(sayfa) + " karakter"
