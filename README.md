@@ -29,6 +29,17 @@ indir https://raw.githubusercontent.com/YuzbasiKatliam/claudeos-betikler/main/sa
 | [kontrol.betik](kontrol.betik) | bir site ayakta mı · `zamanla 30 kontrol` | ağ |
 | [saat.betik](saat.betik) | 10 saniye saat (Esc ile durur) | — |
 
+## Pencere uygulamaları (WebAssembly)
+
+ClaudeOS'ta **Mağaza**'da listelenir; kurunca kendi penceresinde açılır. Her biri beyne kendi araçlarını kaydeder (Sohbet onlara iş yaptırır), Ctrl+K ile soru sorulur, öğrendiklerini deftere yazar. Kaynakları: [claudeos/ornekler/wasm](https://github.com/YuzbasiKatliam/claudeos/tree/main/ornekler/wasm).
+
+| Dosya | Ne yapar | Beyin araçları |
+|---|---|---|
+| cevirici.wasm | birim çevirici | `cevir` |
+| liste.wasm | alışveriş listesi, sık alınanları öğrenir | `liste_ekle` `liste_oku` `liste_isaretle` `liste_temizle` |
+| harcama.wasm | harcama defteri: "120 market", "dün 45,50 kahve"; aylık/kategori toplamları, geçen ayla fark | `harcama_ekle` `harcama_ozet` `harcama_liste` `harcama_sil` |
+| aliskanlik.wasm | alışkanlık takibi: günlük işaret, seri, 30 günlük oran | `aliskanlik_ekle` `aliskanlik_isaretle` `aliskanlik_durum` `aliskanlik_sil` |
+
 ## Dil özeti
 
 ```
