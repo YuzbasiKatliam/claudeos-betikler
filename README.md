@@ -39,6 +39,8 @@ ClaudeOS'ta **Mağaza**'da listelenir; kurunca kendi penceresinde açılır. Her
 | liste.wasm | alışveriş listesi, sık alınanları öğrenir | `liste_ekle` `liste_oku` `liste_isaretle` `liste_temizle` |
 | harcama.wasm | harcama defteri: "120 market", "dün 45,50 kahve"; aylık/kategori toplamları, geçen ayla fark | `harcama_ekle` `harcama_ozet` `harcama_liste` `harcama_sil` |
 | aliskanlik.wasm | alışkanlık takibi: günlük işaret, seri, 30 günlük oran | `aliskanlik_ekle` `aliskanlik_isaretle` `aliskanlik_durum` `aliskanlik_sil` |
+| tarif.wasm | tarifler: malzemeleri kişi sayısına göre ölçekler | `tarif_ekle` `tarif_goster` `tarif_listele` `tarif_sil` |
+| kartlar.wasm | ezber kartları: aralıklı tekrar (1/3/7/16/35 gün), Sohbet'te sınar | `kart_ekle` `kart_durum` `kart_sor` `kart_cevap` `kart_sil` |
 
 ## Dil özeti
 
